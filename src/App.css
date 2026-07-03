@@ -1,0 +1,157 @@
+#root {
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.topo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(25, 82, 156);
+  width: 100%;
+  height: 100px;
+
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.topo h2 {
+  margin: 0;
+}
+
+.topo img{ 
+  width: 10%;
+  height: 35px;
+
+  align-items: center;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 120px;
+} 
+
+button {
+  background-color: rgb(25, 82, 156);
+  color: rgb(195, 201, 216);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+} 
+
+.container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  width: 80%;
+  justify-content: center;
+  margin: 80px auto 0 auto;
+  margin-bottom: 80px;
+  align-items: flex-start;
+}
+
+.cartao {
+  background-color: rgb(17, 44, 77);
+  color: rgb(195, 201, 216);
+  border: 3px solid rgb(25, 82, 156);
+  margin: 10px;
+  padding: 10px;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  width: 200px;
+  
+  min-height: 200px;
+  height: auto;
+  
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+
+  overflow: visible;
+  
+}
+
+.foto {
+  border: 3px solid rgb(25, 82, 156);
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.detalhes {
+  display: none;
+  text-align: left;
+  margin-top: 15px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+  font-size: 14px;
+}
+
+.cartao:hover .detalhes {
+  display: block; 
+}
+
+.cartao:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+
+body {
+  background-color:  rgb(146, 164, 187);
+}
+
+.rodape {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  background-color: rgb(25, 82, 156);
+  margin-top: 10px;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 100px;
+
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+}
+
+.rodape img {
+  width: 10%;
+  height: 35px;
+  position: absolute;
+  left: 50px;
+}
